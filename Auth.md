@@ -6,7 +6,7 @@ User is required to register in order to login and use carpooling application. O
 
 Registration form consists of user first name, last name, valid email address and password which has to be confirmed.
 
-![Register](https://github.com/Bejn0/Carpooling_WebApp_FE/assets/90055500/591e96c5-428e-42e4-bb8e-0a3702dc6637)
+![RegisterFE](https://github.com/Bejn0/Carpooling_WebApp_FE/assets/90055500/95212356-cdc3-4463-a77b-f53d035db0c7)
 
 # Login page
 
@@ -16,5 +16,4 @@ User is required to be logged in in order to user carpooling application. Otherw
 
 Login form consists of user email and password.
 
-![Login](https://github.com/Bejn0/Carpooling_WebApp_FE/assets/90055500/77035701-9449-4ad5-96e8-a87513a86a9f)
-
+![LoginFE](https://github.com/Bejn0/Carpooling_WebApp_FE/assets/90055500/4055edb7-d5fc-443e-908f-4cebf2402134)
