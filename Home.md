@@ -9,6 +9,6 @@ In the top right corner, if the user is not logged in, he can see register and l
 
 In header, if user is logged in, Add ride button will appear, allowing him to create a new ride. User can add rides from his profile page as well.
 
-![Rides](https://github.com/Bejn0/Carpooling_WebApp_FE/assets/90055500/0432fd2f-1d6a-46c9-9373-e8389eb142ec)
+![HomeFE](https://github.com/Bejn0/Carpooling_WebApp_FE/assets/90055500/b9a7efa5-8c31-4795-a15c-5153e311d1f8)
 
 
